@@ -1,0 +1,100 @@
+<resources>
+    <string name="categories">Categories</string>
+    <string name="app_name">FlexiJobs</string>
+    <string name="construction">Construction</string>
+    <string name="education">Education</string>
+    <string name="technical">Technical</string>
+    <string name="office">Office</string>
+    <string name="driving">Driving</string>
+    <string name="designing">Designing</string>
+    <string name="sales">Sales</string>
+    <string name="farming">Farming</string>
+    <string name="delivery">Delivery</string>
+    <string name="creative">Creative</string>
+
+
+    <string name="post_a_new_job">Post a New Job</string>
+    <string name="job_title">Job Title</string>
+    <string name="category">Category</string>
+    <string name="job_description">Job Description</string>
+    <string name="deadline">Deadline</string>
+    <string name="upload_image">Upload image</string>
+    <string name="upload_an_image">Upload an Image</string>
+    <string name="post_job">Post Job</string>
+
+
+    <string name="login">Login</string>
+    <string name="username">Username</string>
+    <string name="password">Password</string>
+    <string name="if_you_dont_have_an_account_ign_up">If you do not have an account, Sign up</string>
+
+
+    <string name="good_morning">Good Morning!</string>
+    <string name="navindu">Navindu</string>
+    <string name="add_your_jobs">Add your jobs</string>
+    <string name="search_for_jobs">Search for jobs</string>
+    <string name="customize_toolba">Construction Jobs</string>
+    <string name="mason_part_time">Mason - Part Time</string>
+    <string name="colombo">Colombo</string>
+    <string name="num">+94 77 456 7890</string>
+    <string name="gampaha">Gampaha</string>
+    <string name="helper_daily_basis">Helper - Daily Basis</string>
+    <string name="kandy">Kandy</string>
+    <string name="more_jobs">More Jobs →</string>
+    <string name="search_jobs">Search jobs...</string>
+    <string name="for_you">For you</string>
+    <string name="carpenter_evening">Carpenter - Evening</string>
+    <string name="teacher_fulltime">Teacher - Full Time</string>
+    <string name="driver_night">Driver - Night Time</string>
+
+
+    <string name="dilhara">Navindu Dilhara</string>
+    <string name="gmail">navindu01@gmail.com</string>
+    <string name="location">Colombo , Sri Lanka.</string>
+    <string name="profession">Freelancer | Mobile App Developer | UI/UX Designer</string>
+    <string name="skills">Skills</string>
+    <string name="skill">Java, Kotlin, Flutter,  Photoshop</string>
+    <string name="signup">Sign Up</string>
+    <string name="jobs_done">Jobs Done</string>
+    <string name="jobs_posted">Jobs Posted</string>
+    <string name="edit">Edit Profile</string>
+    <string name="logout">Logout</string>
+    <string name="budget">Budget</string>
+
+    <string name="firstname">First Name</string>
+    <string name="lastname">Last Name</string>
+    <string name="age">Age</string>
+    <string name="email">Email</string>
+    <string name="mobilenumber">Mobile Number</string>
+    <string name="confirmpassword">Confirm Password</string>
+
+    <string name="construction_jobs">Construction Jobs</string>
+    <string name="painter_weekends">Painter - Weekends</string>
+    <string name="negambo">Negambo</string>
+    <string name="electrician_night">Electrician - Night Shifts</string>
+    <string name="kurunegala">Kurunegala</string>
+    <string name="plumber_urgent">Plumber - Urgent</string>
+    <string name="matara">Matara</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone">Phone</string>
+    <string name="address">Address</string>
+    <string name="bio">Bio</string>
+
+    <string name="seeker">Seeker</string>
+    <string name="provider">Provider</string>
+    <string name="weekly_goals">Weekly Goals</string>
+    <string name="goals1">• Post 3 new services\n• Respond to 10 job requests\n• Complete 5 deliveries</string>
+    <string name="new_goal">Enter your new goal</string>
+    <string name="set_goal">Set new goal</string>
+    <string name="archievements">Archievements</string>
+    <string name="archieve">• Completed 12 service requests\n• Maintained 5-star ratings\n• Gained 15 new clients</string>
+    <string name="progress">Progress of Weekly Tasks</string>
+    <string name="goals2">• Apply for 5 jobs\n• Improve portfolio\n• Complete 2 freelance tasks</string>
+    <string name="archieve2">• Completed 10 jobs\n• Earned 5-star reviews\n• Reached 20 connections</string>
+
+    <string name="welcome">Welcome to FlexiJobs</string>
+    <string name="sub_title">Find Flexible Jobs Instantly</string>
+    <string name="start">START NOW</string>
+
+</resources>
